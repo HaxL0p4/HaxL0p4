@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./.assets/glitch.svg" width="900" alt="">
+<img src="./.assets/glitch.svg" width="900" alt="HaxL0p4">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=VT323&size=26&pause=900&color=B5B5B5&center=true&vCenter=true&width=760&height=50&lines=%5B+segfault+at+0x41414141+%5D;stack+smashing+detected;Binary+Exploitation+%2F%2F+PWN;Reverse+Engineering;the+void+compiles+back;Low-level+%7C+Linux+%7C+Systems)](https://git.io/typing-svg)
 
@@ -10,23 +10,21 @@
 
 <br>
 
-<img src="./assets/pwn.gif" width="850" alt="signal">
+<img src="./.assets/pwn.gif" width="850" alt="signal">
 
 <br>
 
-**[ ᴀʙᴏᴜᴛ ](#about)** ░▒▓ **[ ᴀʀsᴇɴᴀʟ ](#skills--arsenal)** ░▒▓ **[ ᴄᴏɴᴛᴀᴄᴛ ](#find-me)**
+[`about`](#about) &nbsp;/&nbsp; [`arsenal`](#skills--arsenal) &nbsp;/&nbsp; [`stats`](#stats) &nbsp;/&nbsp; [`contact`](#find-me)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:303030,100:050505&height=2" width="100%">
+<img src="./.assets/divider.svg" width="100%" height="6" alt="">
 
-## ░▒▓ ABOUT
+## ABOUT
 
 <div align="center">
 
-# `H̴a̴x̴L̴0̴p̴4̴`
-
-**ʟᴏᴡ-ʟᴇᴠᴇʟ ᴇɴᴛʜᴜsɪᴀsᴛ. sᴇᴄᴜʀɪᴛʏ ʀᴇsᴇᴀʀᴄʜᴇʀ ɪɴ ᴘʀᴏɢʀᴇss.**
+`low-level enthusiast // security researcher in progress`
 
 </div>
 
@@ -39,6 +37,13 @@ binary exploitation
 reverse engineering
 low-level programming
 linux internals
+
+[haxl0p4@arch ~]$ checksec ./reality
+    Arch:     amd64-64-little
+    RELRO:    Partial RELRO
+    Stack:    No canary found
+    NX:       NX enabled
+    PIE:      No PIE (0x400000)
 
 [haxl0p4@arch ~]$ xxd /dev/mind | head -3
 00000000: 4861 784c 3070 3400 0000 0000 0000 0000  HaxL0p4.........
@@ -90,11 +95,11 @@ public:
 };
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:303030,100:050505&height=2" width="100%">
+<img src="./.assets/divider.svg" width="100%" height="6" alt="">
 
 <div align="center">
 
-## ░▒▓ SKILLS & ARSENAL
+## SKILLS & ARSENAL
 
 ![Linux](https://img.shields.io/badge/Linux-3a3a3a?style=for-the-badge&logo=linux&logoColor=d0d0d0&labelColor=0a0a0a)
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-3a3a3a?style=for-the-badge&logo=archlinux&logoColor=d0d0d0&labelColor=0a0a0a)
@@ -114,11 +119,22 @@ public:
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:303030,100:050505&height=2" width="100%">
+<img src="./.assets/divider.svg" width="100%" height="6" alt="">
 
 <div align="center">
 
-## ░▒▓ FIND ME
+## STATS
+
+<img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=HaxL0p4&show_icons=true&hide_border=false&border_color=2a2a2a&bg_color=0a0a0a&title_color=d0d0d0&text_color=9a9a9a&icon_color=7a7a7a&ring_color=8a8a8a" />
+<img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaxL0p4&layout=compact&hide_border=false&border_color=2a2a2a&bg_color=0a0a0a&title_color=d0d0d0&text_color=9a9a9a" />
+
+</div>
+
+<img src="./.assets/divider.svg" width="100%" height="6" alt="">
+
+<div align="center">
+
+## FIND ME
 
 [![GitHub](https://img.shields.io/badge/GitHub-HaxL0p4-3a3a3a?style=for-the-badge&logo=github&logoColor=d0d0d0&labelColor=0a0a0a)](https://github.com/HaxL0p4)
 [![TikTok](https://img.shields.io/badge/TikTok-_.l0pa._-3a3a3a?style=for-the-badge&logo=tiktok&logoColor=d0d0d0&labelColor=0a0a0a)](https://www.tiktok.com/@_.l0pa._)

@@ -1,32 +1,35 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:030303,100:090909&height=220&section=header&text=HaxL0p4&fontSize=90&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:2e2e2e,100:050505&height=200&section=header&stroke=4a4a4a&strokeWidth=2&text=&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Binary+Exploitation+%7C+PWN;Reverse+Engineering;Low-level+Programming;Linux+%7C+Systems+Programming)](https://git.io/typing-svg)
+<img src="./assets/glitch.svg" width="900" alt="HaxL0p4 glitch title">
 
-![Role](https://img.shields.io/badge/ROLE-CYBERSECURITY-FFFFFF?style=for-the-badge&labelColor=050505)
-![OS](https://img.shields.io/badge/OS-ARCH_LINUX-FFFFFF?style=for-the-badge&logo=archlinux&logoColor=FFFFFF&labelColor=050505)
-![Focus](https://img.shields.io/badge/FOCUS-PWN_%7C_REV_%7C_LOW--LEVEL-FFFFFF?style=for-the-badge&labelColor=050505)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=VT323&size=26&pause=900&color=B5B5B5&center=true&vCenter=true&width=760&height=50&lines=%5B+segfault+at+0x41414141+%5D;stack+smashing+detected;Binary+Exploitation+%2F%2F+PWN;Reverse+Engineering;the+void+compiles+back;Low-level+%7C+Linux+%7C+Systems)](https://git.io/typing-svg)
+
+![Role](https://img.shields.io/badge/ROLE-CYBERSECURITY-3a3a3a?style=for-the-badge&labelColor=0a0a0a&logoColor=d0d0d0)
+![OS](https://img.shields.io/badge/OS-ARCH_LINUX-3a3a3a?style=for-the-badge&logo=archlinux&logoColor=d0d0d0&labelColor=0a0a0a)
+![Focus](https://img.shields.io/badge/FOCUS-PWN_%7C_REV_%7C_LOW--LEVEL-3a3a3a?style=for-the-badge&labelColor=0a0a0a)
 
 <br>
 
-<img src="./.assets/pc.gif" width="850" alt="">
+<!-- METTI QUI LA TUA GIF (bianco e nero, loop strano) -->
+<img src="./assets/pwn.gif" width="850" alt="signal">
 
-<br><br>
+<br>
 
-**[ABOUT](#about)** · **[ARSENAL](#skills--arsenal)** · **[CONTACT](#find-me)**
+**[ ᴀʙᴏᴜᴛ ](#about)** ░▒▓ **[ ᴀʀsᴇɴᴀʟ ](#skills--arsenal)** ░▒▓ **[ ᴄᴏɴᴛᴀᴄᴛ ](#find-me)**
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:303030,100:050505&height=2" width="100%">
 
-## ABOUT
+## ░▒▓ ABOUT
 
 <div align="center">
 
-# `HaxL0p4`
+# `H̴a̴x̴L̴0̴p̴4̴`
 
-**Low-level enthusiast. Security researcher in progress.**
+**ʟᴏᴡ-ʟᴇᴠᴇʟ ᴇɴᴛʜᴜsɪᴀsᴛ. sᴇᴄᴜʀɪᴛʏ ʀᴇsᴇᴀʀᴄʜᴇʀ ɪɴ ᴘʀᴏɢʀᴇss.**
 
 </div>
 
@@ -39,6 +42,11 @@ binary exploitation
 reverse engineering
 low-level programming
 linux internals
+
+[haxl0p4@arch ~]$ xxd /dev/mind | head -3
+00000000: 4861 784c 3070 3400 0000 0000 0000 0000  HaxL0p4.........
+00000010: 4141 4141 4141 4141 4141 4141 4141 4141  AAAAAAAAAAAAAAAA
+00000020: 4242 4242 efbe adde 0000 0000 0000 0000  BBBB............
 
 [haxl0p4@arch ~]$ _
 ```
@@ -67,7 +75,7 @@ public:
         "C",
         "C++",
         "Python",
-        "Assembly x84_64",
+        "Assembly x86_64",
         "Rust",
         "Java",
         "Golang",
@@ -84,36 +92,44 @@ public:
     }
 };
 ```
----
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:303030,100:050505&height=2" width="100%">
 
 <div align="center">
 
-## SKILLS & ARSENAL
+## ░▒▓ SKILLS & ARSENAL
 
-![Linux](https://img.shields.io/badge/Linux-FFFFFF?style=for-the-badge&logo=linux&logoColor=FFFFFF&labelColor=050505)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-FFFFFF?style=for-the-badge&logo=archlinux&logoColor=FFFFFF&labelColor=050505)
-![C](https://img.shields.io/badge/C-FFFFFF?style=for-the-badge&logo=c&logoColor=FFFFFF&labelColor=050505)
-![C++](https://img.shields.io/badge/C++-FFFFFF?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF&labelColor=050505)
-![Python](https://img.shields.io/badge/Python-FFFFFF?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=050505)
-![Rust](https://img.shields.io/badge/Rust-FFFFFF?style=for-the-badge&logo=rust&logoColor=FFFFFF&labelColor=050505)
-![Java](https://img.shields.io/badge/Java-FFFFFF?style=for-the-badge&logo=openjdk&logoColor=FFFFFF&labelColor=050505)
-![Assembly](https://img.shields.io/badge/Assembly-FFFFFF?style=for-the-badge&logo=assemblyscript&logoColor=FFFFFF&labelColor=050505)
-![GDB](https://img.shields.io/badge/GDB-FFFFFF?style=for-the-badge&logo=gnu&logoColor=FFFFFF&labelColor=050505)
-![Wireshark](https://img.shields.io/badge/Wireshark-FFFFFF?style=for-the-badge&logo=wireshark&logoColor=FFFFFF&labelColor=050505)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FFFFFF?style=for-the-badge&logo=burpsuite&logoColor=FFFFFF&labelColor=050505)
-![Git](https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git&logoColor=FFFFFF&labelColor=050505)
+![Linux](https://img.shields.io/badge/Linux-3a3a3a?style=for-the-badge&logo=linux&logoColor=d0d0d0&labelColor=0a0a0a)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-3a3a3a?style=for-the-badge&logo=archlinux&logoColor=d0d0d0&labelColor=0a0a0a)
+![C](https://img.shields.io/badge/C-3a3a3a?style=for-the-badge&logo=c&logoColor=d0d0d0&labelColor=0a0a0a)
+![C++](https://img.shields.io/badge/C++-3a3a3a?style=for-the-badge&logo=cplusplus&logoColor=d0d0d0&labelColor=0a0a0a)
+![Python](https://img.shields.io/badge/Python-3a3a3a?style=for-the-badge&logo=python&logoColor=d0d0d0&labelColor=0a0a0a)
+![Rust](https://img.shields.io/badge/Rust-3a3a3a?style=for-the-badge&logo=rust&logoColor=d0d0d0&labelColor=0a0a0a)
+![Java](https://img.shields.io/badge/Java-3a3a3a?style=for-the-badge&logo=openjdk&logoColor=d0d0d0&labelColor=0a0a0a)
+![Assembly](https://img.shields.io/badge/Assembly-3a3a3a?style=for-the-badge&logo=assemblyscript&logoColor=d0d0d0&labelColor=0a0a0a)
+![GDB](https://img.shields.io/badge/GDB-3a3a3a?style=for-the-badge&logo=gnu&logoColor=d0d0d0&labelColor=0a0a0a)
+![Ghidra](https://img.shields.io/badge/Ghidra-3a3a3a?style=for-the-badge&labelColor=0a0a0a)
+![Wireshark](https://img.shields.io/badge/Wireshark-3a3a3a?style=for-the-badge&logo=wireshark&logoColor=d0d0d0&labelColor=0a0a0a)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-3a3a3a?style=for-the-badge&logo=burpsuite&logoColor=d0d0d0&labelColor=0a0a0a)
+![L0p4Map](https://img.shields.io/badge/L0p4Map-3a3a3a?style=for-the-badge&labelColor=0a0a0a)
+![Nmap](https://img.shields.io/badge/Nmap-3a3a3a?style=for-the-badge&logo=nmap&logoColor=d0d0d0&labelColor=0a0a0a)
+![Git](https://img.shields.io/badge/Git-3a3a3a?style=for-the-badge&logo=git&logoColor=d0d0d0&labelColor=0a0a0a)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:303030,100:050505&height=2" width="100%">
 
 <div align="center">
 
-## FIND ME
+## ░▒▓ FIND ME
 
-[![GitHub](https://img.shields.io/badge/GitHub-HaxL0p4-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=050505)](https://github.com/HaxL0p4)
+[![GitHub](https://img.shields.io/badge/GitHub-HaxL0p4-3a3a3a?style=for-the-badge&logo=github&logoColor=d0d0d0&labelColor=0a0a0a)](https://github.com/HaxL0p4)
+[![TikTok](https://img.shields.io/badge/TikTok-_.l0pa._-3a3a3a?style=for-the-badge&logo=tiktok&logoColor=d0d0d0&labelColor=0a0a0a)](https://www.tiktok.com/@_.l0pa._)
 
-[![TikTok](https://img.shields.io/badge/TikTok-_.l0pa._-FFFFFF?style=for-the-badge&logo=tiktok&logoColor=FFFFFF&labelColor=050505)](https://www.tiktok.com/@_.l0pa._)
+<br>
 
--- -
+`*** stack smashing detected ***: terminated`
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:2e2e2e,100:050505&height=120&section=footer&stroke=4a4a4a&strokeWidth=2)
+
 </div>

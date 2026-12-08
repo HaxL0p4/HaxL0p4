@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="./assets/pwn.gif" width="850" alt="Animated PWN stack visualization">
+<img src="./assets/pwn.gif" width="850" alt="">
 
 <br>
 

@@ -12,7 +12,7 @@
 
 <img src="./.assets/pwn.gif" width="850" alt="">
 
-<br>
+<br><br>
 
 **[ABOUT](#about)** · **[ARSENAL](#skills--arsenal)** · **[CONTACT](#find-me)**
 

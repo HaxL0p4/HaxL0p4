@@ -99,7 +99,6 @@ public:
 ![Java](https://img.shields.io/badge/Java-FFFFFF?style=for-the-badge&logo=openjdk&logoColor=FFFFFF&labelColor=050505)
 ![Assembly](https://img.shields.io/badge/Assembly-FFFFFF?style=for-the-badge&logo=assemblyscript&logoColor=FFFFFF&labelColor=050505)
 ![GDB](https://img.shields.io/badge/GDB-FFFFFF?style=for-the-badge&logo=gnu&logoColor=FFFFFF&labelColor=050505)
-![Ghidra](https://img.shields.io/badge/Ghidra-FFFFFF?style=for-the-badge&logoColor=FFFFFF&labelColor=050505)
 ![Wireshark](https://img.shields.io/badge/Wireshark-FFFFFF?style=for-the-badge&logo=wireshark&logoColor=FFFFFF&labelColor=050505)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FFFFFF?style=for-the-badge&logo=burpsuite&logoColor=FFFFFF&labelColor=050505)
 ![Git](https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git&logoColor=FFFFFF&labelColor=050505)

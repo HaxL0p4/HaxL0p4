@@ -30,6 +30,19 @@
 
 </div>
 
+```bash
+[haxl0p4@arch ~]$ whoami
+HaxL0p4
+
+[haxl0p4@arch ~]$ cat /proc/interests
+binary exploitation
+reverse engineering
+low-level programming
+linux internals
+
+[haxl0p4@arch ~]$ _
+```
+
 ```cpp
 #include <iostream>
 #include <string>
@@ -71,20 +84,6 @@ public:
     }
 };
 ```
-
-```bash
-[haxl0p4@arch ~]$ whoami
-HaxL0p4
-
-[haxl0p4@arch ~]$ cat /proc/interests
-binary exploitation
-reverse engineering
-low-level programming
-linux internals
-
-[haxl0p4@arch ~]$ _
-```
-
 ---
 
 <div align="center">
@@ -118,12 +117,6 @@ linux internals
 [![GitHub](https://img.shields.io/badge/GitHub-HaxL0p4-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=050505)](https://github.com/HaxL0p4)
 
 [![TikTok](https://img.shields.io/badge/TikTok-_.l0pa._-FFFFFF?style=for-the-badge&logo=tiktok&logoColor=FFFFFF&labelColor=050505)](https://www.tiktok.com/@_.l0pa._)
-
-<br>
-
-```bash
-[haxl0p4@arch ~]$ _
-```
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:030303,100:000000&height=120&section=footer)
 

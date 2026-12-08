@@ -12,7 +12,7 @@
 
 <img src="./assets/pwn-stack.gif" width="850" alt="Animated PWN stack visualization">
 
-<br><br>
+<br>
 
 **[ABOUT](#about)** · **[ARSENAL](#skills--arsenal)** · **[CONTACT](#find-me)**
 

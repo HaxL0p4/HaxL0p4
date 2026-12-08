@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="./.assets/pwn.gif" width="850" alt="">
+<img src="./.assets/pc.gif" width="850" alt="">
 
 <br><br>
 

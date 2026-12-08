@@ -102,8 +102,6 @@ public:
 ![Ghidra](https://img.shields.io/badge/Ghidra-FFFFFF?style=for-the-badge&logoColor=FFFFFF&labelColor=050505)
 ![Wireshark](https://img.shields.io/badge/Wireshark-FFFFFF?style=for-the-badge&logo=wireshark&logoColor=FFFFFF&labelColor=050505)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FFFFFF?style=for-the-badge&logo=burpsuite&logoColor=FFFFFF&labelColor=050505)
-![L0p4Map](https://img.shields.io/badge/L0p4Map-FFFFFF?style=for-the-badge&logoColor=FFFFFF&labelColor=050505)
-![Nmap](https://img.shields.io/badge/Nmap-FFFFFF?style=for-the-badge&logo=nmap&logoColor=FFFFFF&labelColor=050505)
 ![Git](https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git&logoColor=FFFFFF&labelColor=050505)
 
 </div>

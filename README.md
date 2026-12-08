@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="./assets/pwn-stack.gif" width="850" alt="Animated PWN stack visualization">
+<img src="./assets/pwn.gif" width="850" alt="Animated PWN stack visualization">
 
 <br>
 
@@ -118,6 +118,5 @@ public:
 
 [![TikTok](https://img.shields.io/badge/TikTok-_.l0pa._-FFFFFF?style=for-the-badge&logo=tiktok&logoColor=FFFFFF&labelColor=050505)](https://www.tiktok.com/@_.l0pa._)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:030303,100:000000&height=120&section=footer)
-
+-- -
 </div>

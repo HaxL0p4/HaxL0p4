@@ -1,8 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:2e2e2e,100:050505&height=200&section=header&stroke=4a4a4a&strokeWidth=2&text=&animation=fadeIn)
-
-<img src="./assets/glitch.svg" width="900" alt="HaxL0p4 glitch title">
+<img src="./.assets/glitch.svg" width="900" alt="">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=VT323&size=26&pause=900&color=B5B5B5&center=true&vCenter=true&width=760&height=50&lines=%5B+segfault+at+0x41414141+%5D;stack+smashing+detected;Binary+Exploitation+%2F%2F+PWN;Reverse+Engineering;the+void+compiles+back;Low-level+%7C+Linux+%7C+Systems)](https://git.io/typing-svg)
 
@@ -12,7 +10,6 @@
 
 <br>
 
-<!-- METTI QUI LA TUA GIF (bianco e nero, loop strano) -->
 <img src="./assets/pwn.gif" width="850" alt="signal">
 
 <br>

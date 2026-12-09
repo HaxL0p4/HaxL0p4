@@ -14,6 +14,9 @@
 
 <br>
 
+<sub><i>:(){ :|:& };:</i></sub>
+<br>
+
 [`about`](#about) &nbsp;/&nbsp; [`arsenal`](#skills--arsenal) &nbsp;/&nbsp; [`contact`](#find-me)
 
 </div>

@@ -14,7 +14,7 @@
 
 <br>
 
-[`about`](#about) &nbsp;/&nbsp; [`arsenal`](#skills--arsenal) &nbsp;/&nbsp; [`stats`](#stats) &nbsp;/&nbsp; [`contact`](#find-me)
+[`about`](#about) &nbsp;/&nbsp; [`arsenal`](#skills--arsenal) &nbsp;/&nbsp; [`contact`](#find-me)
 
 </div>
 
@@ -37,8 +37,14 @@ binary exploitation
 reverse engineering
 low-level programming
 linux internals
+programming
+web attacks
+cryptography
+forensics
+network security
+CTF challenges
 
-[haxl0p4@arch ~]$ checksec ./reality
+[haxl0p4@arch ~]$ checksec ./haxl0p4
     Arch:     amd64-64-little
     RELRO:    Partial RELRO
     Stack:    No canary found
@@ -116,17 +122,6 @@ public:
 ![L0p4Map](https://img.shields.io/badge/L0p4Map-3a3a3a?style=for-the-badge&labelColor=0a0a0a)
 ![Nmap](https://img.shields.io/badge/Nmap-3a3a3a?style=for-the-badge&logo=nmap&logoColor=d0d0d0&labelColor=0a0a0a)
 ![Git](https://img.shields.io/badge/Git-3a3a3a?style=for-the-badge&logo=git&logoColor=d0d0d0&labelColor=0a0a0a)
-
-</div>
-
-<img src="./.assets/divider.svg" width="100%" height="6" alt="">
-
-<div align="center">
-
-## STATS
-
-<img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=HaxL0p4&show_icons=true&hide_border=false&border_color=2a2a2a&bg_color=0a0a0a&title_color=d0d0d0&text_color=9a9a9a&icon_color=7a7a7a&ring_color=8a8a8a" />
-<img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaxL0p4&layout=compact&hide_border=false&border_color=2a2a2a&bg_color=0a0a0a&title_color=d0d0d0&text_color=9a9a9a" />
 
 </div>
 

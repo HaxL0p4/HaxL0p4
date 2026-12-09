@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="./.assets/pc.gif" width="850" alt="signal">
+<img src="./.assets/skull.gif" width="850" alt="signal">
 
 <br>
 

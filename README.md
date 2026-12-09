@@ -101,6 +101,9 @@ public:
         std::cout << "Initializing..." << std::endl;
         std::cout << "Loading environment..." << std::endl;
         std::cout << "Ready." << std::endl;
+        for (const auto &[key, value] : social) {
+             std::cout << "Follow me on " << key << " --> " << value << endl;
+        }    
     }
 };
 ```

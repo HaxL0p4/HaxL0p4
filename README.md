@@ -60,9 +60,7 @@ CTF challenges
 ```
 
 ```cpp
-#include <iostream>
-#include <string>
-#include <vector>
+#include <bits/stdc++.h>
 
 class HaxL0p4 {
 private:
@@ -91,6 +89,12 @@ public:
         "Dart",
         "Kotlin",
         "Javascript",
+    };
+
+    std::unordered_map<std::string, std::string> social = {
+         {"Github", "HaxL0p4"},
+         {"Tiktok", "_.l0pa._"},
+         {"Reddit", "u/HaxL0p4"}
     };
 
     void initialize() {
